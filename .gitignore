@@ -1,0 +1,17 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# YOLO models
+*.pt
+
+# Test videos and datasets
+*.mp4
+*.avi
+*.crdownload
+MOT17/
+
+# Generated outputs
+runs/
